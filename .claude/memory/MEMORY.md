@@ -1,0 +1,2 @@
+- [Webso site v2](project_webso_site.md) — Next.js 16 rebuild, Isidor-inspired design, FI/EN
+- [Design feedback](feedback_design_approach.md) — Illustrations must be conceptually unique, not generic cubes
